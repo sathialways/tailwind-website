@@ -1,0 +1,168 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tailwind Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="font-sans">
+    <!-- navbar -->
+    <nav class="absolute w-full z-10 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <ul class="flex space-x-6">
+                <li><a href="#" class="text-gray-700 hover:text-blue-600">Home</a></li>
+                <li><a href="#" class="text-gray-700 hover:text-blue-600">About</a></li>
+                <li><a href="#" class="text-gray-700 hover:text-blue-600">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- middle navbar -->
+    <nav class="block md:hidden bg-white shadow">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <h1 class="text-lg font-bold">Landing</h1>
+            <button id="menu-toggle" class="text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden px-4 pb-4">
+            <ul class="space-y-2">
+                <li><a href="#" class="block text-gray-700">Home</a></li>
+                <li><a href="#" class="block text-gray-700">About</a></li>
+                <li><a href="#" class="block text-gray-700">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-6 items-center">
+            <div>
+                <h2 class="text-3xl md:text-5xl font-bold">Introduce Your Product Quickly & Effectively</h2>
+                <p class=" mt-4 text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni dolore voluptatum vero doloremque cum possimus cumque neque minus quo? Doloribus, rem exercitationem dolor vitae, eius consectetur inventore dolorem sed sint totam ut laboriosam. Id totam dolore quia pariatur facilis. Autem atque, nulla quisquam reiciendis doloremque molestiae id veritatis expedita similique.</p>
+                <div class="mt-6 flex gap-3">
+                    <a href="#" class="bg-blue-600 text-white px-4 py-2 text-sm rounded">Purchase UI Kit</a>
+                    <a href="#" class=" border border-blue-600 text-blue-600 px-4 py-2 text-sm rounded hover:bg-blue-700 hover:text-white">Learn More</a>
+                </div>
+            </div>
+            <div class="">
+                <img src="./imgi_1_Hero.png" class="w-full" alt="Hero Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-5xl font-bold mb-4">Light, Fast & Powerful</h2>
+                <p class=" text-lg">
+                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum ab ipsa iste blanditiis rem laboriosam aspernatur voluptate ipsam fugit laborum. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor...
+                </p>
+                <div class="grid grid-cols-2 gap-6 mt-8">
+                    <div>
+                        <img src="./imgi_2_Combined Shape.png" alt="" class="mb-3">
+                        <h6 class="font-semibold mb-2">Title Goes Here</h6>
+                        <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                    </div>
+                    <div>
+                        <img src="./imgi_2_Combined Shape.png" alt="" class="mb-3">
+                        <h6 class="font-semibold mb-2">Title Goes Here</h6>
+                        <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet, consectetuer adipiscing elit.</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <img src="./imgi_3_undraw_mobile_login_ikmv.png" alt="" class="w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Info section -->
+
+    <section class="px-4 space-y-80">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <img src="./imgi_4_lfp-2.png" alt="">
+            <div>
+                <h3 class="text-3xl font-semibold mb-4">Light, Fast & Powerful</h3>
+                <p class="text-gray-600 mb-2">Lorem ipsum dolor sit amet, consectetuer adipiscing elit...</p>
+                <p class="text-gray-600">Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem...</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <img src="./imgi_5_lfp-3.png" alt="">
+            <div>
+                <h3 class="text-3xl font-semibold mb-4">Light, Fast & Powerful</h3>
+                <p class="text-gray-600 mb-2">Lorem ipsum dolor sit amet, consectetuer adipiscing elit...</p>
+                <p class="text-gray-600">Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem...</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <img src="./imgi_6_lfp-4.png" alt="">
+            <div>
+                <h3 class="text-3xl font-semibold mb-4">Light, Fast & Powerful</h3>
+                <p class="text-gray-600 mb-2">Lorem ipsum dolor sit amet, consectetuer adipiscing elit...</p>
+                <p class="text-gray-600">Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Footer -->
+
+    <footer class="relative bg-[#f2f5fe] mt-14">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 h-16 w-[100%] bg-white rounded-b-3xl"></div>
+    <div class="min-h-screen flex items-center justify-center text-center px-4">
+      <div class="max-w-xl">
+        <h3 class="text-3xl font-semibold mb-4">A Price To Suit Everyone</h3>
+        <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor...</p>
+        <h2 class="text-4xl font-bold mb-2">$40</h2>
+        <p class="text-gray-600">UI Design Kit</p>
+        <p class="text-sm text-gray-500">See, One price. Simple.</p>
+        <button class="mt-6 bg-blue-600 text-white py-2 px-8 cursor-pointer rounded">Purchase Now</button>
+      </div>
+    </div>
+  </footer>
+   
+  <!-- Bottom Footer -->
+
+   <section class="bg-[#E6ECFE] py-6">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center border-b pb-4">
+        <p class="text-sm text-gray-600">©2023 Yourcompany</p>
+        <h2 class="text-2xl font-bold">Landing</h2>
+        <button class="bg-blue-600 text-white text-xs py-2 px-4 rounded cursor-pointer">Purchase Now</button>
+      </div>
+      <div class="flex flex-col md:flex-row justify-between items-center mt-4">
+        <ul class="flex space-x-4">
+          <li><a href="#" class="text-gray-600 text-sm">Home</a></li>
+          <li><a href="#" class="text-gray-600 text-sm">About</a></li>
+          <li><a href="#" class="text-gray-600 text-sm">Contact</a></li>
+        </ul>
+        <ul class="flex space-x-4 mt-4 md:mt-0">
+          <li><a href="#" class="text-gray-600"><i class="fa-brands fa-facebook-f"></i></a></li>
+          <li><a href="#" class="text-gray-600"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          <li><a href="#" class="text-gray-600"><i class="fa-brands fa-twitter"></i></a></li>
+          <li><a href="#" class="text-gray-600"><i class="fa-brands fa-youtube"></i></a></li>
+          <li><a href="#" class="text-gray-600"><i class="fa-brands fa-instagram"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+<script>
+    document.getElementById("menu-toggle").addEventListener("click", function () {
+      const menu = document.getElementById("mobile-menu");
+      menu.classList.toggle("hidden");
+    });
+</script>
+
+
+</body>
+
+</html>
